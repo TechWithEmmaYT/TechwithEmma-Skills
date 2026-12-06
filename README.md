@@ -174,6 +174,16 @@ npx skills add TechWithEmmaYT/TechwithEmma-Skills --skill web-ui-design
 
 The complete instructions are in [`skills/web-ui-design/SKILL.md`](skills/web-ui-design/SKILL.md).
 
+### TechWithEmma UI
+
+Builds React and Next.js UI from the TechWithEmma UI registry (`@twe`) with only the shadcn CLI, no MCP server needed. It sets up the registry (free, or Pro with a `TWE_TOKEN`), searches blocks by section, checks each install with `view` and `--dry-run`, installs blocks with their shadcn dependencies, fills them with the user's real content, keeps a page in one style, applies themes and style kits, and handles Pro access errors honestly.
+
+```bash
+npx skills add TechWithEmmaYT/TechwithEmma-Skills --skill techwithemma-ui
+```
+
+The complete instructions are in [`skills/techwithemma-ui/SKILL.md`](skills/techwithemma-ui/SKILL.md).
+
 ### Plan Database
 
 Inspects a product or codebase and proposes a concise database diagram, ORM choice, query-backed indexes, Redis decision, and MVP-to-scale plan.
@@ -265,6 +275,10 @@ skills/
 ├── plan-project/
 │   ├── SKILL.md
 │   └── agents/openai.yaml
+├── techwithemma-ui/
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   └── references/catalog.md
 └── web-ui-design/
     ├── SKILL.md
     ├── agents/openai.yaml

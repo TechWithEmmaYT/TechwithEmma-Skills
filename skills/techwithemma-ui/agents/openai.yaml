@@ -1,0 +1,4 @@
+interface:
+  display_name: "TechWithEmma UI"
+  short_description: "Build UI from TechWithEmma blocks with the shadcn CLI, no MCP needed"
+  default_prompt: "Use $techwithemma-ui to set up the @twe registry in my project and build this page from TechWithEmma UI blocks."
