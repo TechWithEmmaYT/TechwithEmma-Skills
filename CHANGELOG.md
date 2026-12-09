@@ -25,6 +25,7 @@ This project follows [Semantic Versioning](https://semver.org/). Changes that al
 
 ### Changed
 
+- Updated `techwithemma-ui` for the current registry. Free blocks now install with no `components.json` change because `@twe` is in shadcn's official directory; only Pro needs the token header. Names drop the style word (`hero-waitlist`, `auth-split-login`), blocks install to `components/<name>.tsx` and shared pieces to `components/ui/twe-ui/`. Adds flows (`auth-flow`, `analytics-flow`... with real routes), the six style kits, the Page builder, Zod + shadcn Field forms with React Hook Form and TanStack Form hand-offs, router links, one app layout, splitting big blocks, and a closing next-step suggestion. The catalog lists all 60 categories, the flows and the styles.
 - Fixed plan and design document registration across `plan-project`, `mobile-ui-design`, and `web-ui-design`. Pointers were written only to `AGENTS.md`, which Claude Code ignores whenever a `CLAUDE.md` is present, so saved plans and design handoffs were silently invisible to later agents. All three now resolve the instruction file the project actually loads, write an imperative pointer with its trigger instead of a bare link, keep one current entry per document, and avoid writing internal documents into a published `docs/` site.
 
 - Strengthened standalone `expo-native-builder` with automatic onboarding motion guidance, adaptable welcome/paywall patterns, early artwork requests, and motion recipes including a guarded fingerprint hold-to-fill implementation blueprint.
