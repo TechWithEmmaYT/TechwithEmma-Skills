@@ -6,6 +6,10 @@ This project follows [Semantic Versioning](https://semver.org/). Changes that al
 
 ## [Unreleased]
 
+### Removed
+
+- `fullstack-monorepo-setup`.
+
 ### Added
 
 - `techwithemma-ui` for building UI from the TechWithEmma UI registry (`@twe`) with only the shadcn CLI, for agents that do not use the MCP server. Covers both the free registry setup and the Pro setup with `TWE_TOKEN`, and warns that the header form of `components.json` breaks every `@twe` command, search included, when the token is unset. Also covers searching one section at a time and the richer `/api/ui-search` index, inspecting with `view` and `--dry-run` before installing, and using Props blocks versus Section blocks. It keeps a page in one style, installs themes and style kits, and gives a table of registry error messages with the next step for each. Tested against the live registry with shadcn 4.24.1.

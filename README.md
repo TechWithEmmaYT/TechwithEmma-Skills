@@ -134,16 +134,6 @@ npx skills add TechWithEmmaYT/TechwithEmma-Skills --skill expo-better-auth
 
 The complete instructions are in [`skills/expo-better-auth/SKILL.md`](skills/expo-better-auth/SKILL.md).
 
-### Full-stack Monorepo Setup
-
-Scaffolds a pnpm and Turborepo workspace with a Node.js API, Vite React admin, Expo mobile app, shared ESLint and TypeScript configs, and a Tailwind web UI package. shadcn/ui stays optional.
-
-```bash
-npx skills add TechWithEmmaYT/TechwithEmma-Skills --skill fullstack-monorepo-setup
-```
-
-The complete instructions are in [`skills/fullstack-monorepo-setup/SKILL.md`](skills/fullstack-monorepo-setup/SKILL.md).
-
 ### Plan Project
 
 Interviews the user in focused batches, resolves product and technical ambiguity, and produces a validated project specification before implementation planning begins.
@@ -231,13 +221,6 @@ skills/
 │       ├── onboarding-flows.md
 │       ├── paywall-ui.md
 │       └── reusable-components.md
-├── fullstack-monorepo-setup/
-│   ├── SKILL.md
-│   ├── agents/openai.yaml
-│   └── references/
-│       ├── deployment.md
-│       ├── expo-monorepo.md
-│       └── package-layout.md
 ├── mobile-ui-design/
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
